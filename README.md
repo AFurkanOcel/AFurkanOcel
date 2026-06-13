@@ -85,7 +85,7 @@ Current areas I focus on:
   <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square" />
   <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" />
   <img src="https://img.shields.io/badge/Authentication-455A64?style=flat-square" />
-  <img src="https://img.shields.io/badge/Layered%20Architecture-FF8C00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Modular%20Layered%20Architecture-FF8C00?style=flat-square" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Testing-6DB33F?style=flat-square" />
@@ -98,6 +98,14 @@ Current areas I focus on:
 ---
 
 ## Featured Projects
+
+### SafeMotion
+
+A fall and inactivity monitoring platform with mobile sensor collection, a real-time caregiver dashboard, device pairing, alert workflows, CSV export, Swagger documentation, automated backend tests, and Docker Compose support.
+
+**Node.js**, **Express**, **TypeScript**, **React**, **React Native**, **Socket.IO**, **PostgreSQL**, **Prisma**, **JWT**, **Docker Compose**, **Vitest**
+
+Repository: [github.com/AFurkanOcel/SafeMotion](https://github.com/AFurkanOcel/SafeMotion)
 
 ### MyTripStoria
 
@@ -114,14 +122,6 @@ An AI-supported security scoring and monitoring platform designed for Pardus/Lin
 **Python**, **ASP.NET Core Web API**, **Entity Framework Core**, **SQL Server**, **Docker**, **Chart.js**, **Ollama**
 
 Repository: [github.com/AFurkanOcel/SysScore](https://github.com/AFurkanOcel/SysScore)
-
-### SafeMotion
-
-A fall and inactivity monitoring platform with mobile sensor collection, a real-time caregiver dashboard, device pairing, alert workflows, CSV export, Swagger documentation, automated backend tests, and Docker Compose support.
-
-**Node.js**, **Express**, **TypeScript**, **React**, **React Native**, **Socket.IO**, **PostgreSQL**, **Prisma**, **JWT**, **Docker Compose**, **Vitest**
-
-Repository: [github.com/AFurkanOcel/SafeMotion](https://github.com/AFurkanOcel/SafeMotion)
 
 ---
 
