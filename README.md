@@ -85,7 +85,7 @@ Current areas I focus on:
   <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square" />
   <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" />
   <img src="https://img.shields.io/badge/Authentication-455A64?style=flat-square" />
-  <img src="https://img.shields.io/badge/Modular%20Layered%20Architecture-FF8C00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Layered%20Architecture-FF8C00?style=flat-square" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Testing-6DB33F?style=flat-square" />
