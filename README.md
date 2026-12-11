@@ -14,7 +14,7 @@ Software developer focused on full-stack applications, backend systems, mobile a
   <a href="mailto:furkanocel5@gmail.com">
     <img src="https://img.shields.io/badge/Email-furkanocel5%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="./Ahmet_Furkan_Öcel_CV.pdf">
+  <a href="./CV.pdf">
     <img src="https://img.shields.io/badge/CV-Download-49B03E?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="CV" />
   </a>
 </p>
